@@ -1,5 +1,6 @@
 # CineBlink
-Exports one still per shot change from a film (MKV / H.264 / HDR / log) at original resolution, without tone mapping.
+The complete tool for film analysis and understanding shotlists and editing. Find your introduction here:
+**Website:** [www.2zu1film.com/cineblink](https://www.2zu1film.com/cineblink)
 
 ## Build
     brew install ffmpeg
